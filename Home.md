@@ -1,0 +1,10 @@
+Welcome to the homelab-operations wiki!
+
+public key temp
+```
+ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAABAQCSpc9dIVZAtWpubldWWubRzfjTMNUwx2lNcQWRUklFgKUTIXr
+jZo88T44fiFxyK4ppg+Lt39z9zo/dcsmH4zfx8N4UkTsTmZMRgTzRE6U8rows7jb4MhOq2ASib9PBD7Z
+QWegn6eEU/QfH4LnPrgw7sjNrqdr/MNYMSXoCh2CJYlMUeWxLw9MxNbQrGw/UBkeWq4qsM31PBZDE1IE
+YBruYdkiQ//nlINX2uaz2vEHvStiAv0V+HgAsZPu289dtu1hEvijQJ1Yjy46HR0tgI+ME25eDCJu3EXf
+ddQDrFyvaoD1hMhCUhSyqvYxF1ppq9Nt+kRG6MOEEmxNTDVAokdIv
+```
